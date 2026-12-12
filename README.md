@@ -1,5 +1,5 @@
 <!-- readme-visual-refresh:banner -->
-![Download-Journal-cover — hand-drawn project banner](assets/readme/banner.svg)
+![Journal Covers · Nature 系列期刊封面合集](assets/readme/vortex.jpg)
 <!-- /readme-visual-refresh:banner -->
 
 # Nature封面合集下载
